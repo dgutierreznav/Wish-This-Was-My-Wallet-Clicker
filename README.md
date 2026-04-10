@@ -1,7 +1,7 @@
 # I Wish This Was My Wallet Clicker
 
 <p align="center">
-  <img src="./imgs/screenshot.png" width="500">
+  <img src="./imgs/screenshot.png" width="400">
 </p>
 
 ¡Bienvenido al simulador de acumulación de riqueza definitiva! Este es un juego...
