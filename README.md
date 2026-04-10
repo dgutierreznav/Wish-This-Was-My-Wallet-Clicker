@@ -1,10 +1,8 @@
 # I Wish This Was My Wallet Clicker
 
 <p align="center">
-  <img src="./imgs/screenshot.png" width="400">
+  <img src="./imgs/screenshot.png" width="500">
 </p>
-
-¡Bienvenido al simulador de acumulación de riqueza definitiva! Este es un juego...
 
 ¡Bienvenido al simulador de acumulación de riqueza definitiva! I Wish This Was My Wallet Clicker es un juego tipo clicker desarrollado en Python utilizando la librería Tkinter.
 
