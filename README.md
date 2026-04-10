@@ -1,6 +1,8 @@
-# Wish This Was My Wallet Clicker
+# I Wish This Was My Wallet Clicker
 
-¡Bienvenido al simulador de acumulación de riqueza definitiva! Wish This Was My Wallet Clicker es un juego tipo clicker desarrollado en Python utilizando la librería Tkinter.
+![Captura del juego](./imgs/screenshot.png)
+
+¡Bienvenido al simulador de acumulación de riqueza definitiva! I Wish This Was My Wallet Clicker es un juego tipo clicker desarrollado en Python utilizando la librería Tkinter.
 
 Este proyecto fue creado para entender la lógica de interfaces gráficas, manejo de estados globales y el uso de temporizadores en bucles de eventos.
 
@@ -31,12 +33,12 @@ Este proyecto fue creado para entender la lógica de interfaces gráficas, manej
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/dgutierreznav/wish-this-was-my-wallet.git
-   cd wish-this-was-my-wallet
+   git clone https://github.com/dgutierreznav/i-wish-this-was-my-wallet.git
+   cd i-wish-this-was-my-wallet
 
 2. Estructura del archivos:
    ```bash
-   Wish-This-Was-My-Wallet-Clicker/
+   I-Wish-This-Was-My-Wallet-Clicker/
    ├── main.py
    └── imgs/
        └── img.png  <-- Tu moneda o botón principal
